@@ -26,3 +26,4 @@ $_lang['babel.babeltranslation.cultureKey'] = 'Klucz kultury, w której powinien
 $_lang['babel.babeltranslation.resourceId'] = 'Rozdzielana przecinkami lista identyfikatorów zasobów, dla których należy określić rozdzielaną przecinkami listę przetłumaczonych zasobów w contextKey/cultureKey.';
 $_lang['babel.babeltranslation.showUnpublished'] = 'Określa, czy wyświetlane są niepublikowane tłumaczenia.';
 $_lang['babel.babeltranslation.toPlaceholder'] = 'Określa, czy dane wyjściowe mają być zrzucane do nazwy podanego symbolu zastępczego.';
+$_lang['babel.babellinks.outputSeparator'] = 'Separator między linkami do języków.';
