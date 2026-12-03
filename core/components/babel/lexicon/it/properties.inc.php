@@ -24,3 +24,4 @@ $_lang['babel.babeltranslation.cultureKey'] = 'Chiave della cultura in cui deve 
 $_lang['babel.babeltranslation.resourceId'] = 'Elenco separato da virgole di ID di risorse di cui si deve determinare un elenco separato da virgole di risorse tradotte nel contextKey/cultureKey.';
 $_lang['babel.babeltranslation.showUnpublished'] = 'Specifica se vengono mostrate le traduzioni non pubblicate.';
 $_lang['babel.babeltranslation.toPlaceholder'] = 'Specifica se scaricare l\'output nel nome del segnaposto dato.';
+$_lang['babel.babellinks.outputSeparator'] = 'Separatore tra i link alle lingue.';
