@@ -26,3 +26,4 @@ $_lang['babel.babeltranslation.cultureKey'] = 'Chave da cultura na qual o recurs
 $_lang['babel.babeltranslation.resourceId'] = 'Lista separada por vírgulas de IDs de recursos dos quais deve ser determinada uma lista separada por vírgulas de recursos traduzidos na contextKey/cultureKey.';
 $_lang['babel.babeltranslation.showUnpublished'] = 'Especifica se as traduções não publicadas são mostradas.';
 $_lang['babel.babeltranslation.toPlaceholder'] = 'Especifica se a saída deve ser despejada no nome do espaço reservado fornecido.';
+$_lang['babel.babellinks.outputSeparator'] = 'Separador entre os links dos idiomas.';
